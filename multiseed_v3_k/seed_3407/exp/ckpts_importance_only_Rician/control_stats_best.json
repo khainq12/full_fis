@@ -1,0 +1,12 @@
+{
+  "A_std": 0.02916919649578631,
+  "A_range": 0.1335325911641121,
+  "I_A_corr": 0.9980620220303535,
+  "channel_rel_mean": 0.6939532533288002,
+  "delta_mean": 0.15913043916225433,
+  "score_abs_mean": 0.1621991414576769,
+  "A_channel_rel_corr": 0.0,
+  "A_los_rel_corr": 0.0,
+  "los_rel_mean": 0.0,
+  "fading_selectivity_mean": 0.0
+}

@@ -1,0 +1,4 @@
+Input files: 3
+Seeds: 1234, 2026, 3407
+Rows: 1134
+OK: at least 3 seeds for every reported configuration.

@@ -1,0 +1,6 @@
+Input method for gain table: full
+K values: 0, 0.25, 0.5, 1, 2, 4, 10
+Selected SNR values: -7, 1, 10
+los_rel difference K=10 minus K=4: 0.109
+nlos_amp difference K=4 minus K=10: 0.146
+Interpretation: K=4 and K=10 are both LoS-dominant under K/(K+1); small PSNR differences between them are expected.

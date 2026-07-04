@@ -1,0 +1,7 @@
+{
+  "linear": "multiseed_v3_k/seed_3407/exp/ckpts_linear_Rician/fis_power_best.pth",
+  "importance_only": "multiseed_v3_k/seed_3407/exp/ckpts_importance_only_Rician/fis_power_best.pth",
+  "channel_only": "multiseed_v3_k/seed_3407/exp/ckpts_channel_only_Rician/fis_power_best.pth",
+  "snr_only": "multiseed_v3_k/seed_3407/exp/ckpts_snr_only_Rician/fis_power_best.pth",
+  "full": "multiseed_v3_k/seed_3407/exp/ckpts_full_Rician/fis_power_best.pth"
+}

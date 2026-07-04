@@ -1,0 +1,54 @@
+{
+  "channel": "Rician",
+  "rician_k": 0.0,
+  "train_rician_k_list": [
+    0.0,
+    1.0,
+    4.0,
+    10.0
+  ],
+  "eval_rician_k_list": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    4.0,
+    10.0
+  ],
+  "dataset": "cifar10",
+  "image_size": 32,
+  "budget": 1.0,
+  "mode": "full",
+  "snr_min": -10.0,
+  "snr_max": 13.0,
+  "train_snr_list": [
+    -10.0,
+    -7.0,
+    -4.0,
+    -1.0,
+    1.0,
+    4.0,
+    7.0,
+    10.0,
+    13.0
+  ],
+  "eval_snr_list": [
+    -10.0,
+    -7.0,
+    -4.0,
+    -1.0,
+    1.0,
+    4.0,
+    7.0,
+    10.0,
+    13.0
+  ],
+  "rayleigh_equalize": false,
+  "seed": 3407,
+  "ratio": 0.1667,
+  "baseline_ckpt": "multiseed_v3_k/seed_3407/exp/ckpts_baseline_Rician/baseline_best.pth",
+  "warmstart_controller_only_epochs": 10,
+  "finetune_lr": 1e-05,
+  "snr_only_use_baseline_backbone": false
+}
